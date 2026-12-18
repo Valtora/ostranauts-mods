@@ -12,6 +12,8 @@ Each mod repo documents itself. What spans several of them lives in [docs/](docs
 
 - [mods.md](docs/mods.md): which mods exist, the game install and version, the
   `strGameVersion` rule, and why a plugin must switch off when its data is missing.
+- [game-notes.md](docs/game-notes.md): how the game's data, power, crew AI, shops and
+  Workshop upload behave, from decompiling it while building these mods.
 - [item-lifecycle.md](docs/item-lifecycle.md): the install/repair/damage/destroy wiring
   traps. Read before adding or auditing any fixture.
 - [game-updates.md](docs/game-updates.md): what a game update does to built plugins, and
