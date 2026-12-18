@@ -1,0 +1,26 @@
+[
+  {
+    "strName" : "ClipWorkLamp01On",
+    "strSlotImage" : "paperdoll/held/bodyWorkLamp01Belt",
+    "strSlotImageUnder" : null,
+    "strIASlot" : null,
+    "strIAUnslot" : null,
+    "strIASlotParents" : null,
+    "strIAUnslotParents" : null,
+    "bWholeBody" : true,
+    "mapMeshTextures" : [
+    ]
+  },
+  {
+    "strName" : "ClipWorkLamp01Off",
+    "strSlotImage" : "paperdoll/held/bodyWorkLamp01BeltOff",
+    "strSlotImageUnder" : null,
+    "strIASlot" : null,
+    "strIAUnslot" : null,
+    "strIASlotParents" : null,
+    "strIAUnslotParents" : null,
+    "bWholeBody" : true,
+    "mapMeshTextures" : [
+    ]
+  }
+]

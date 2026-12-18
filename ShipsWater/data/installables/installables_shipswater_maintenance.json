@@ -1,0 +1,1687 @@
+[
+  {
+    "strName": "WaterTankSmallUndamage",
+    "strActionCO": "ItmWaterTankSmall",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmall"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallDismantle",
+    "strActionCO": "ItmWaterTankSmall",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankSmallDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallLooseUndamage",
+    "strActionCO": "ItmWaterTankSmallLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmallLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallLooseDismantle",
+    "strActionCO": "ItmWaterTankSmallLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankSmallLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallDmgRepair",
+    "strActionCO": "ItmWaterTankSmallDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x1",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmall"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallDmgLooseRepair",
+    "strActionCO": "ItmWaterTankSmallDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x1",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmallLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallDmgInstall",
+    "strActionCO": "ItmWaterTankSmallDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankSmallUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankSmallUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmallDmg"
+    ],
+    "strStartInstall": "ItmWaterTankSmallDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankSmallDmgUninstall",
+    "strActionCO": "ItmWaterTankSmallDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankSmallInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankSmallDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumUndamage",
+    "strActionCO": "ItmWaterTankMedium",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMedium"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumDismantle",
+    "strActionCO": "ItmWaterTankMedium",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankMediumDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumLooseUndamage",
+    "strActionCO": "ItmWaterTankMediumLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMediumLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumLooseDismantle",
+    "strActionCO": "ItmWaterTankMediumLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankMediumLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumDmgRepair",
+    "strActionCO": "ItmWaterTankMediumDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x3"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMedium"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumDmgLooseRepair",
+    "strActionCO": "ItmWaterTankMediumDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x3"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMediumLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumDmgInstall",
+    "strActionCO": "ItmWaterTankMediumDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankMediumUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankMediumUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMediumDmg"
+    ],
+    "strStartInstall": "ItmWaterTankMediumDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankMediumDmgUninstall",
+    "strActionCO": "ItmWaterTankMediumDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankMediumInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankMediumDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeUndamage",
+    "strActionCO": "ItmWaterTankLarge",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLarge"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeDismantle",
+    "strActionCO": "ItmWaterTankLarge",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankLargeDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeLooseUndamage",
+    "strActionCO": "ItmWaterTankLargeLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLargeLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeLooseDismantle",
+    "strActionCO": "ItmWaterTankLargeLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankLargeLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeDmgRepair",
+    "strActionCO": "ItmWaterTankLargeDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x4"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLarge"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeDmgLooseRepair",
+    "strActionCO": "ItmWaterTankLargeDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x4"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLargeLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeDmgInstall",
+    "strActionCO": "ItmWaterTankLargeDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankLargeUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankLargeUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLargeDmg"
+    ],
+    "strStartInstall": "ItmWaterTankLargeDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankLargeDmgUninstall",
+    "strActionCO": "ItmWaterTankLargeDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankLargeInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankLargeDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01Undamage",
+    "strActionCO": "ItmShower01",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmShower01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01Dismantle",
+    "strActionCO": "ItmShower01",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmShower01Dismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01LooseUndamage",
+    "strActionCO": "ItmShower01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmShower01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01LooseDismantle",
+    "strActionCO": "ItmShower01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmShower01LooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01DmgRepair",
+    "strActionCO": "ItmShower01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMotor=1.0x1",
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmShower01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01DmgLooseRepair",
+    "strActionCO": "ItmShower01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMotor=1.0x1",
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmShower01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01DmgInstall",
+    "strActionCO": "ItmShower01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsShower01UninstalledDmg",
+    "aInputs": [
+      "TIsShower01UninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmShower01Dmg"
+    ],
+    "strStartInstall": "ItmShower01Dmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "Shower01DmgUninstall",
+    "strActionCO": "ItmShower01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsShower01InstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmShower01DmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteUndamage",
+    "strActionCO": "ItmWaterTankWaste",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWaste"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteDismantle",
+    "strActionCO": "ItmWaterTankWaste",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteLooseUndamage",
+    "strActionCO": "ItmWaterTankWasteLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteLooseDismantle",
+    "strActionCO": "ItmWaterTankWasteLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteDmgRepair",
+    "strActionCO": "ItmWaterTankWasteDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x4"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWaste"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteDmgLooseRepair",
+    "strActionCO": "ItmWaterTankWasteDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x4"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteDmgInstall",
+    "strActionCO": "ItmWaterTankWasteDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankWasteUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankWasteUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteDmg"
+    ],
+    "strStartInstall": "ItmWaterTankWasteDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteDmgUninstall",
+    "strActionCO": "ItmWaterTankWasteDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankWasteInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallUndamage",
+    "strActionCO": "ItmWaterTankWasteSmall",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmall"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallDismantle",
+    "strActionCO": "ItmWaterTankWasteSmall",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteSmallDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallLooseUndamage",
+    "strActionCO": "ItmWaterTankWasteSmallLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmallLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallLooseDismantle",
+    "strActionCO": "ItmWaterTankWasteSmallLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteSmallLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallDmgRepair",
+    "strActionCO": "ItmWaterTankWasteSmallDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x1",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmall"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallDmgLooseRepair",
+    "strActionCO": "ItmWaterTankWasteSmallDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x1",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmallLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallDmgInstall",
+    "strActionCO": "ItmWaterTankWasteSmallDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankWasteSmallUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankWasteSmallUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmallDmg"
+    ],
+    "strStartInstall": "ItmWaterTankWasteSmallDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteSmallDmgUninstall",
+    "strActionCO": "ItmWaterTankWasteSmallDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankWasteSmallInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteSmallDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumUndamage",
+    "strActionCO": "ItmWaterTankWasteMedium",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMedium"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumDismantle",
+    "strActionCO": "ItmWaterTankWasteMedium",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteMediumDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumLooseUndamage",
+    "strActionCO": "ItmWaterTankWasteMediumLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMediumLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumLooseDismantle",
+    "strActionCO": "ItmWaterTankWasteMediumLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterTankWasteMediumLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumDmgRepair",
+    "strActionCO": "ItmWaterTankWasteMediumDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x3"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMedium"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumDmgLooseRepair",
+    "strActionCO": "ItmWaterTankWasteMediumDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsMechSmall=1.0x2",
+      "TIsScrapSteel=1.0x3"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMediumLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumDmgInstall",
+    "strActionCO": "ItmWaterTankWasteMediumDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterTankWasteMediumUninstalledDmg",
+    "aInputs": [
+      "TIsWaterTankWasteMediumUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMediumDmg"
+    ],
+    "strStartInstall": "ItmWaterTankWasteMediumDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterTankWasteMediumDmgUninstall",
+    "strActionCO": "ItmWaterTankWasteMediumDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterTankWasteMediumInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterTankWasteMediumDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterFilterWaterUndamage",
+    "strActionCO": "ItmWaterFilterWater",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterFilterWater"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterFilterWaterDismantle",
+    "strActionCO": "ItmWaterFilterWater",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterFilterWaterDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterFilterWaterDmgRepair",
+    "strActionCO": "ItmWaterFilterWaterDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsPartsElecSmall=1.0x1",
+      "TIsScrapSteel=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterFilterWater"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerUndamage",
+    "strActionCO": "ItmWaterRecycler",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterRecycler"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerDismantle",
+    "strActionCO": "ItmWaterRecycler",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterRecyclerDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerLooseUndamage",
+    "strActionCO": "ItmWaterRecyclerLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterRecyclerLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerLooseDismantle",
+    "strActionCO": "ItmWaterRecyclerLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs item into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmWaterRecyclerLooseDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerDmgLooseRepair",
+    "strActionCO": "ItmWaterRecyclerDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs item to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMotor=1.0x1",
+      "TIsMobo=1.0x1",
+      "TIsPartsMechSmall=1.0x2",
+      "TIsPartsElecSmall=1.0x2",
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmWaterRecyclerLoose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterRepairProgress",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerDmgInstall",
+    "strActionCO": "ItmWaterRecyclerDmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs item.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsWaterRecyclerUninstalledDmg",
+    "aInputs": [
+      "TIsWaterRecyclerUninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterRecyclerDmg"
+    ],
+    "strStartInstall": "ItmWaterRecyclerDmg",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterInstallProgress",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "WaterRecyclerDmgUninstall",
+    "strActionCO": "ItmWaterRecyclerDmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls item.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsWaterRecyclerInstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmWaterRecyclerDmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDShipsWaterUninstallProgress",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  }
+]

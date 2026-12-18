@@ -1,0 +1,17 @@
+[
+  {
+    "strName" : "beltlamp",
+    "strNameFriendly" : "Suit Lamp",
+    "strHitboxImage" : "paperdoll/HBbeltlamp",
+    "strIconImage" : "paperdoll/HBbeltlampIcon",
+    "nItems" : 1,
+    "nDepth" : 12,
+    "fAlignX" : 0.0,
+    "fAlignY" : 0.0,
+    "bAlignSlot" : true,
+    "bHoldSlot" : true,
+    "bHide" : false,
+    "bCarried" : true,
+    "bAllowStacks" : false
+  }
+]

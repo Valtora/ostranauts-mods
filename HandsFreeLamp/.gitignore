@@ -1,0 +1,8 @@
+# Build output (the plugin is rebuilt by deploy.ps1 via ModTools).
+bin/
+obj/
+
+# OS cruft.
+Thumbs.db
+desktop.ini
+.DS_Store

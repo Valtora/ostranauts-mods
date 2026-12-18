@@ -1,0 +1,491 @@
+[
+  {
+    "strName": "ItmWaterTankSmallDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankSmallLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankSmallDamage",
+    "aCOs": [
+      "MSWaterTankSmallDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankSmallDamage",
+    "aCOs": [
+      "ItmWaterTankSmallDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankSmallLooseDamage",
+    "aCOs": [
+      "MSWaterTankSmallLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankSmallLooseDamage",
+    "aCOs": [
+      "ItmWaterTankSmallDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankMediumDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x3",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankMediumLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x3",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankMediumDamage",
+    "aCOs": [
+      "MSWaterTankMediumDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankMediumDamage",
+    "aCOs": [
+      "ItmWaterTankMediumDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankMediumLooseDamage",
+    "aCOs": [
+      "MSWaterTankMediumLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankMediumLooseDamage",
+    "aCOs": [
+      "ItmWaterTankMediumDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankLargeDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x4",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankLargeLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x4",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankLargeDamage",
+    "aCOs": [
+      "MSWaterTankLargeDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankLargeDamage",
+    "aCOs": [
+      "ItmWaterTankLargeDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankLargeLooseDamage",
+    "aCOs": [
+      "MSWaterTankLargeLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankLargeLooseDamage",
+    "aCOs": [
+      "ItmWaterTankLargeDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmShower01Dismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x1",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmShower01LooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x1",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTShower01Damage",
+    "aCOs": [
+      "MSShower01Damage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmShower01Damage",
+    "aCOs": [
+      "ItmShower01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTShower01LooseDamage",
+    "aCOs": [
+      "MSShower01LooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmShower01LooseDamage",
+    "aCOs": [
+      "ItmShower01DmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x4",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x4",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankWasteDamage",
+    "aCOs": [
+      "MSWaterTankWasteDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteDamage",
+    "aCOs": [
+      "ItmWaterTankWasteDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankWasteLooseDamage",
+    "aCOs": [
+      "MSWaterTankWasteLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteLooseDamage",
+    "aCOs": [
+      "ItmWaterTankWasteDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankWasteSmallDamage",
+    "aCOs": [
+      "MSWaterTankWasteSmallDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallDamage",
+    "aCOs": [
+      "ItmWaterTankWasteSmallDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankWasteSmallLooseDamage",
+    "aCOs": [
+      "MSWaterTankWasteSmallLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallLooseDamage",
+    "aCOs": [
+      "ItmWaterTankWasteSmallDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x3",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmScrapSteel=1.0x3",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterTankWasteMediumDamage",
+    "aCOs": [
+      "MSWaterTankWasteMediumDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumDamage",
+    "aCOs": [
+      "ItmWaterTankWasteMediumDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterTankWasteMediumLooseDamage",
+    "aCOs": [
+      "MSWaterTankWasteMediumLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumLooseDamage",
+    "aCOs": [
+      "ItmWaterTankWasteMediumDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterFilterWaterDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmPartsElecSmall01=1.0x1",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterFilterWaterDamage",
+    "aCOs": [
+      "MSWaterFilterWaterDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterFilterWaterDamage",
+    "aCOs": [
+      "ItmWaterFilterWaterDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterRecyclerDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmComponentMobo01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmPartsElecSmall01=1.0x2",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmWaterRecyclerLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmComponentMobo01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmPartsElecSmall01=1.0x2",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTWaterRecyclerDamage",
+    "aCOs": [
+      "MSWaterRecyclerDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterRecyclerDamage",
+    "aCOs": [
+      "ItmWaterRecyclerDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTWaterRecyclerLooseDamage",
+    "aCOs": [
+      "MSWaterRecyclerLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmWaterRecyclerLooseDamage",
+    "aCOs": [
+      "ItmWaterRecyclerDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "CONDShipsWaterInstallProgress",
+    "aCOs": [
+      "TUpInstallProgress=1x5"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CONDShipsWaterUninstallProgress",
+    "aCOs": [
+      "TUpUninstallProgress=1x5"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CONDShipsWaterRepairProgress",
+    "aCOs": [
+      "TUpRepairProgress=1x5"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CONDShipsWaterUndamageProgress",
+    "aCOs": [
+      "TDnStatDamage=1x0.00625"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CONDShipsWaterDismantleProgress",
+    "aCOs": [
+      "TUpStatDismantleProgress=1x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  }
+]

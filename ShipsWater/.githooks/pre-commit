@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# Refuse a commit whose three version stamps disagree (v0.16.4 and v0.16.5 shipped with the
+# data marker left at 0.16.3, so every player's log reported a false VERSION MISMATCH).
+# Reads the staged copies, since those are what is being committed.
+plugin=$(git show :ShipsWater/plugin/src/Plugin.cs | sed -n 's/.*PluginVersion = "\([^"]*\)".*/\1/p')
+modinfo=$(git show :ShipsWater/mod_info.json | sed -n 's/.*"strModVersion": "\([^"]*\)".*/\1/p')
+marker=$(git show :ShipsWater/data/conditions_simple/conditions_simple_shipswater.json | sed -n '/"IsShipsWaterDataVersion"/{n;s/.*"\([^"]*\)".*/\1/p;}')
+if [ -z "$plugin" ] || [ "$plugin" != "$modinfo" ] || [ "$plugin" != "$marker" ]; then
+    echo "pre-commit: version stamps disagree, commit refused." >&2
+    echo "  Plugin.cs PluginVersion         ${plugin:-<not found>}" >&2
+    echo "  mod_info.json strModVersion     ${modinfo:-<not found>}" >&2
+    echo "  IsShipsWaterDataVersion marker  ${marker:-<not found>}" >&2
+    exit 1
+fi
+
+exit 0

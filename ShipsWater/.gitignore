@@ -1,0 +1,9 @@
+# BepInEx plugin build artifacts (Slice 2)
+bin/
+obj/
+*.user
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini

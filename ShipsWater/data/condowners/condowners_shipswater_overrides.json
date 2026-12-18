@@ -1,0 +1,51 @@
+[
+  {
+    "strName" : "ItmToilet01",
+    "strNameShort" : "Toilet",
+    "strNameFriendly" : "Toilet",
+    "strItemDef" : "ItmToilet01",
+    "strType"    : "Item",
+    "strLoot"    : null,
+    "aInteractions" : [
+      "SeekDefecation",
+      "SeekDefecationNoNeed"
+    ],
+    "aStartingConds" : [
+      "IsToilet01=1.0x1",
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsContainer=1.0x1",
+      "IsOpening10cmUp=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsNotValidDrop=1.0x1",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1",
+      "IsWaterFixture=1.0x1",
+      "StatBasePrice=1.0x623.00",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatMass=1.0x125.0",
+      "StatVolume=1.0x0.02",
+      "StatLiqH2O=1.0x20",
+      "StatDamageMax=1.0x10",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1"
+    ],
+    "strContainerCT"    : "TIsFitContainerSolid",
+    "nContainerHeight"   : 3,
+    "nContainerWidth"   : 3,
+    "mapCondTolerance"       : [
+    ],
+    "mapPoints"      : [
+      "use,0,24",
+      "sit,0,-7"
+    ],
+    "aUpdateCommands" : [
+      "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+    ],
+    "mapGUIPropMaps"  : null,
+    "strPortraitImg"  : "ItmToilet01",
+    "jsonPI"            : null,
+    "strAudioEmitter" : "ItmToilet01Sound"
+  }
+]

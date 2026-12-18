@@ -1,0 +1,32 @@
+[h1]No longer maintained[/h1]
+I've stopped working on this mod. I start a new job in January 2027 and won't have time to update it, fix bugs or answer requests. It stays on the Workshop as it is and will keep working until a game update breaks it.
+
+Anyone is welcome to take it over. The full source is on GitHub under the MIT licence, in the [url=https://github.com/Valtora/ostranauts-mods/tree/main/TestudoSafePump]TestudoSafePump folder of ostranauts-mods[/url]. Fork it, change it and publish your own version on the Workshop. The one condition is credit: keep the licence's copyright notice, and say in your description that your version is based on Testudo Safe Pump by Valtora. If you pick it up, leave a link in the comments here so players can find you.
+
+Thanks to everyone who played it and reported bugs.
+
+A safe filling cabinet for your O2 Bottles. Load up to three empty bottles inside, bolt an O2 Canister into its side socket, wire it to power, switch it on, and it tops each bottle up to a safe 99% and stops - no more burst bottles from overfilling on the standard pump.
+
+[b]Original idea by [url=https://steamcommunity.com/]pgames-food[/url] - full credit to them for the concept.[/b]
+
+[h1]Updating from 0.3.0 or earlier? Re-check your wiring[/h1]
+0.3.0 moved where this cabinet takes power, and a cabinet already installed in a save picks up the new hookup positions when the save loads, so an existing unit could quietly go dark and stop filling. 0.3.1 ends that for good: the cabinet now accepts power from [b]any[/b] tile touching it, on any side. If yours stopped filling, run a conduit up to any adjacent tile and set the panel to AUTO or ON. The amber connectors on the cabinet's edges show where the hookups are.
+
+[h1]Why you want it[/h1]
+The standard air pump force-feeds gas with no cutoff, which is why an O2 Bottle bursts unless you nurse it in Slow mode with the game clock crawling and your finger on the pause key. The Testudo Safe Pump does that babysitting for you: it fills each bottle to exactly 99% of capacity and stops on its own, even at fast-forward.
+
+[h1]Features[/h1]
+[list]
+[*][b]Never overfills[/b] - fills each stored O2 Bottle to a safe 99% and stops. A bottle can never reach the burst threshold.
+[*][b]Three bottles in, one canister on the side[/b] - the cabinet holds up to three empty O2 Bottles in its internal rack. A standard O2 Canister installs into the open socket on the cabinet's front-right corner (the same install action you use for any canister) and feeds the fill. It depletes as it works - uninstall the empty and bolt in a fresh one.
+[*][b]Familiar pump controls[/b] - an OFF / AUTO / ON panel. OFF draws no power and fills nothing; AUTO and ON both fill any bottle that needs it, up to 99%, then idle.
+[*][b]Part of the ship[/b] - a real wired appliance, and a forgiving one: a conduit on [b]any[/b] tile touching the cabinet powers it, from any side. The amber connectors on its edges mark the hookups. Build it from the HVAC menu, or buy the loose unit at station furnishing, supply and environment kiosks. Install, uninstall, repair, restore and dismantle it like any other fixture.
+[*][b]Salvage[/b] - some derelicts arrive with one already installed, occasionally damaged, occasionally with a part-full O2 Canister already bolted into its socket.
+[*][b]Tunable[/b] - fill target %, fill speed, tick rate and the salvage odds are all config options.
+[/list]
+
+[h1]Requires the BepInEx Mod Loader[/h1]
+The safe-fill logic lives in a code plugin. Subscribe to the BepInEx Mod Loader and complete its one-time setup first - without it you get a decorative cabinet that doesn't fill anything.
+
+[h1]Configuration[/h1]
+Everything lives in BepInEx/config/com.ostranauts.testudosafepump.cfg and retunes live in a config manager: the fill target (99% default), how long a bottle takes to fill, the tick interval, verbose logging, and the derelict spawn / damaged / loaded-canister chances.

@@ -1,0 +1,22 @@
+[
+  {
+    "strName" : "ToolWorkLamp01OnUndamage",
+    "strActionCO" : "ItmToolWorkLamp01On",
+    "strActionGroup" : "Work",
+    "strTooltip" : "Reduces item's wear and tear to prevent damage.",
+    "strInteractionTemplate" : "ACTUndamageTEMP",
+    "CTThem" : "TIsUndamageableNotContained",
+    "aInputs" : [ ],
+    "fTargetPointRange" : 2.0,
+    "fDuration" : 0.001,
+    "bSparks" : true,
+    "aToolCTsUse" : [ "TIsToolMortorq", "TIsToolSoldering" ],
+    "aLootCOs" : [ "ItmToolWorkLamp01On" ],
+    "strJobType" : "repair",
+    "strAllowLootCTsUs" : "CTWorkProgressAPPS",
+    "strAllowLootCTsThem" : "CONDHandsFreeLampUndamageProgress",
+    "strProgressStat" : "StatDamage",
+    "strCTThemMultCondTools" : "IsToolMortorq",
+    "strCTThemMultCondUs" : "StatInstallRateAPPS"
+  }
+]

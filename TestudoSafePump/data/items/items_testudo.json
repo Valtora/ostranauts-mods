@@ -1,0 +1,58 @@
+[
+  {
+    "strName": "ItmSafePumpTestudo",
+    "strImg": "ItmSafePumpTestudo",
+    "strImgNorm": "ItmSafePumpTestudon",
+    "strImgDamaged": "ItmSafePumpTestudoDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "Blank", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoDmg",
+    "strImg": "ItmSafePumpTestudoDmg",
+    "strImgNorm": "ItmSafePumpTestudon",
+    "strImgDamaged": "",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "Blank", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoLoose",
+    "strImg": "ItmSafePumpTestudoLoose",
+    "strImgNorm": "ItmSafePumpTestudoLoosen",
+    "strImgDamaged": "ItmSafePumpTestudoDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank" ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoDmgLoose",
+    "strImg": "ItmSafePumpTestudoDmgLoose",
+    "strImgNorm": "ItmSafePumpTestudoLoosen",
+    "strImgDamaged": "",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank" ]
+  }
+]

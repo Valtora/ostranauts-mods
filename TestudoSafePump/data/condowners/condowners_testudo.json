@@ -1,0 +1,171 @@
+[
+  {
+    "strName": "ItmSafePumpTestudo",
+    "strNameShort": "Safe Pump",
+    "strNameFriendly": "Testudo Safe Pump",
+    "strDesc": "A safe O2 Bottle filling cabinet. Load its rack with up to three empty O2 Bottles, install an O2 Canister into the open socket on its front-right corner, run a conduit to any tile touching the cabinet, and switch it to AUTO or ON: it tops each bottle up to a safe 99% of capacity and stops, so a bottle can never burst from overfilling. Draws oxygen from the socketed canister, which depletes as it works. Idea by pgames-food.",
+    "strItemDef": "ItmSafePumpTestudo",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory",
+      "GUISafePumpTestudo"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsPowered=1.0x1",
+      "IsSafePumpTestudo=1.0x1",
+      "IsContainer=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "StatBasePrice=1.0x2500.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatDismantleProgressMax=1.0x300",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x6",
+      "IsMechanical=1.0x1",
+      "IsCategoryHVAC=1.0x1",
+      "IsSignalable=1.0x1"
+    ],
+    "strContainerCT": "TIsFitContainerSafePumpO2Bottle",
+    "nContainerHeight": 1,
+    "nContainerWidth": 3,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTSafePumpTestudoDamage,StatDamageMax,1.0",
+      "Electrical,Electrical"
+    ],
+    "mapPoints": [
+      "use,0,24",
+      "O2Supply,8,8",
+      "PowerA,8,-24",
+      "PowerB,-8,-24",
+      "PowerC,-8,24",
+      "PowerD,8,24",
+      "PowerE,-24,8",
+      "PowerF,-24,-8",
+      "PowerG,24,8",
+      "PowerH,24,-8"
+    ],
+    "mapGUIPropMaps": [
+      "Panel A",
+      "SafePumpTestudoUI",
+      "Electrical"
+    ],
+    "strPortraitImg": "ItmSafePumpTestudo",
+    "aTickers": [
+      "Power"
+    ],
+    "jsonPI": "SafePumpTestudo01"
+  },
+  {
+    "strName": "ItmSafePumpTestudoLoose",
+    "strNameShort": "Safe Pump",
+    "strNameFriendly": "Testudo Safe Pump (Loose)",
+    "strDesc": "A safe O2 Bottle filling cabinet, uninstalled. Install it on a clear 2x2 patch of floor and run a conduit to any tile touching it, then load its rack with empty O2 Bottles and install an O2 Canister into its corner socket. Idea by pgames-food.",
+    "strItemDef": "ItmSafePumpTestudoLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSafePumpTestudo=1.0x1",
+      "IsSolid=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "StatBasePrice=1.0x2500.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatDismantleProgressMax=1.0x300",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x6",
+      "IsMechanical=1.0x1",
+      "IsCategoryHVAC=1.0x1"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTSafePumpTestudoLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag", "Blank"
+    ],
+    "strPortraitImg": "ItmSafePumpTestudoLoose"
+  },
+  {
+    "strName": "ItmSafePumpTestudoDmg",
+    "strNameShort": "Safe Pump",
+    "strNameFriendly": "Testudo Safe Pump (Damaged)",
+    "strDesc": "A safe O2 Bottle filling cabinet, damaged and inoperable. Repair it to restore safe filling. Idea by pgames-food.",
+    "strItemDef": "ItmSafePumpTestudoDmg",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsDamaged=1.0x1",
+      "IsSafePumpTestudo=1.0x1",
+      "IsContainer=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "StatBasePrice=1.0x400.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatDismantleProgressMax=1.0x300",
+      "StatRepairProgressMax=1.0x300",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x16",
+      "IsMechanical=1.0x1",
+      "IsCategoryHVAC=1.0x1"
+    ],
+    "strContainerCT": "TIsFitContainerSafePumpO2Bottle",
+    "nContainerHeight": 1,
+    "nContainerWidth": 3,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTSafePumpTestudoDestroy,StatDamageMax,1.0"
+    ],
+    "mapPoints": [
+      "use,0,24",
+      "O2Supply,8,8"
+    ],
+    "strPortraitImg": "ItmSafePumpTestudoDmg"
+  },
+  {
+    "strName": "ItmSafePumpTestudoDmgLoose",
+    "strNameShort": "Safe Pump",
+    "strNameFriendly": "Testudo Safe Pump (Damaged, Loose)",
+    "strDesc": "A safe O2 Bottle filling cabinet, uninstalled and damaged. Repair it, then install it on a clear 2x2 patch of floor and run a conduit to any tile touching it. Idea by pgames-food.",
+    "strItemDef": "ItmSafePumpTestudoDmgLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSafePumpTestudo=1.0x1",
+      "IsDamaged=1.0x1",
+      "IsSolid=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "StatBasePrice=1.0x400.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatDismantleProgressMax=1.0x300",
+      "StatRepairProgressMax=1.0x300",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x16",
+      "IsMechanical=1.0x1",
+      "IsCategoryHVAC=1.0x1"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTSafePumpTestudoDestroy,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag", "Blank"
+    ],
+    "strPortraitImg": "ItmSafePumpTestudoDmgLoose"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "strName" : "CONDHandsFreeLampUndamageProgress",
+    "aCOs" : [ "TDnStatDamage=1x0.00625" ],
+    "aLoots" : [ ],
+    "strType" : "trigger"
+  }
+]

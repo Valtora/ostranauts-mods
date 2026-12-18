@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Unit tests for the mod's pure logic. Kept in the repo but NOT part of the mod:
+       ModTools\deploy.ps1 only builds plugin\*.csproj and only ships data\/images\/mod_info,
+       so this project is never built into the plugin DLL nor uploaded to the Workshop. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <IsPublishable>false</IsPublishable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Compile the plugin's game-free water arithmetic straight into the test assembly, so the
+         algorithms are tested exactly as the plugin runs them (no Assembly-CSharp reference). -->
+    <Compile Include="..\plugin\src\WaterMath.cs" />
+  </ItemGroup>
+
+</Project>

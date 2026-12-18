@@ -1,0 +1,52 @@
+[
+  {
+    "strName": "TIsSafePumpTestudoUninstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [ "IsSafePumpTestudo" ],
+    "aForbids": [ "IsInstalled", "IsDamaged" ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsSafePumpTestudoInstalled",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [ "IsSafePumpTestudo", "IsInstalled" ],
+    "aForbids": [ "IsDamaged" ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsSafePumpTestudoUninstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [ "IsSafePumpTestudo", "IsDamaged" ],
+    "aForbids": [ "IsInstalled" ],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsSafePumpTestudoInstalledDmg",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [ "IsSafePumpTestudo", "IsInstalled", "IsDamaged" ],
+    "aForbids": [],
+    "aTriggers": [],
+    "bAND": true
+  },
+  {
+    "strName": "TIsFitContainerSafePumpO2Bottle",
+    "strCondName": "",
+    "fChance": 1.0,
+    "fCount": 1.0,
+    "aReqs": [ "IsVesselO2", "IsHandheld" ],
+    "aForbids": [ "IsRTA" ],
+    "aTriggers": [],
+    "bAND": true
+  }
+]

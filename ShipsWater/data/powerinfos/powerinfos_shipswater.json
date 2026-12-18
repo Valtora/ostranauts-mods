@@ -1,0 +1,18 @@
+[
+  {
+    "strName": "WaterRecycler01",
+    "aInputPts": [
+      "PowerA",
+      "PowerB",
+      "PowerC",
+      "PowerD"
+    ],
+    "fAmount": 0.0016,
+    "strIntPowerOn": "MSWaterRecyclerPowerOn",
+    "strIntPowerOff": "MSWaterRecyclerPowerOff",
+    "strShutDownCT": "TIsConnctedSignalledOff",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

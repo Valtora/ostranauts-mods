@@ -1,0 +1,30 @@
+[
+  {
+    "strName" : "DefecationFinish",
+    "strTitle" : "Defecating",
+    "strDesc" : "[us] [has] finished defecating.",
+    "strActionGroup" : "Use",
+    "strTargetPoint" : null,
+    "fTargetPointRange" : 0,
+    "strAnim"           : "Defecating",
+    "strTeleport"       : "sit",
+    "strIdleAnim"       : "Idle",
+    "strBubble"         : "BblToilet",
+    "aInverse"          : [
+      "DoneUsingWander,[us],[them]",
+      "DoneUsing,[us],[them]"
+    ],
+    "fDuration"         : 0.00034,
+    "strThemType"       : "Other",
+    "strRaiseUI"        : null,
+    "nLogging"         : 1,
+    "bIgnoreFeelings" : true,
+    "LootCTsUs"       : "CTDefecateUsSuccess",
+    "LootCTsThem"     : "CTToiletFlush",
+    "CTTestUs"           : "TCanDefecate",
+    "CTTestThem"         : null,
+    "aLootItms"       : [
+    ],
+    "objLootModeSwitch"    : null
+  }
+]

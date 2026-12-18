@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OstranautsRoot>C:\Program Files (x86)\Steam\steamapps\common\Ostranauts</OstranautsRoot>
+    <OstranautsManaged>$(OstranautsRoot)\Ostranauts_Data\Managed</OstranautsManaged>
+    <OstranautsBepInExCore>$(OstranautsRoot)\BepInEx\core</OstranautsBepInExCore>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>TestudoSafePump</AssemblyName>
+    <RootNamespace>TestudoSafePump</RootNamespace>
+    <!-- Version/Product are NOT set here on purpose. GenerateAssemblyInfo is off, so MSBuild emits
+         no version attributes; the DLL's version is single-sourced from Plugin.PluginVersion via
+         src/AssemblyInfo.cs. A <Version> here would be inert and drift out of date. -->
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+  </ItemGroup>
+
+  <!-- Game + Unity + BepInEx assemblies. Private=false so we never copy/redistribute them. -->
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(OstranautsManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(OstranautsManaged)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(OstranautsManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx">
+      <HintPath>$(OstranautsBepInExCore)\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(OstranautsBepInExCore)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+[
+  {
+    "strName": "SafePumpTestudo01",
+    "aInputPts": [
+      "PowerA",
+      "PowerB",
+      "PowerC",
+      "PowerD",
+      "PowerE",
+      "PowerF",
+      "PowerG",
+      "PowerH"
+    ],
+    "fAmount": 0.0016,
+    "strIntPowerOn": "MSSafePumpTestudoPowerOn",
+    "strIntPowerOff": "MSSafePumpTestudoPowerOff",
+    "strShutDownCT": "TIsConnctedSignalledOff",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

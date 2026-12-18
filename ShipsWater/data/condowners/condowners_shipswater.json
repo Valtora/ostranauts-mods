@@ -1,0 +1,698 @@
+[
+  {
+    "strName": "ItmWaterTankSmall",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Small Water Tank",
+    "strDesc": "A compact 1x1 potable-water tank holding 75 L. It feeds the ship's sink, shower, and toilet through under-deck plumbing, doubles as a drinking fountain, and refills as Potable Water at any station's refuel kiosk.",
+    "strItemDef": "ItmWaterTankSmall",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory",
+      "SeekDrink",
+      "SeekDrinkHydratorNotThirstyPlayer",
+      "SeekDrinkGluttonously",
+      "ACTDispenseLiquid"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsContainer=1.0x1.0",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankSmall=1.0x1",
+      "StatBasePrice=1.0x150.0",
+      "StatInstallProgressMax=1.0x400",
+      "StatUninstallProgressMax=1.0x400",
+      "StatVolume=1.0x0.2",
+      "StatMass=1.0x12.0",
+      "StatDamageMax=1.0x12",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x120"
+    ],
+    "strContainerCT": "TIsFitContainerLiquid",
+    "nContainerHeight": 2,
+    "nContainerWidth": 2,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankSmallDamage,StatDamageMax,1.0"
+    ],
+    "mapPoints": [
+      "use,0,-16"
+    ],
+    "strPortraitImg": "ItmWaterTankSmall",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankSmallLoose",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Small Water Tank (Loose)",
+    "strDesc": "A compact 1x1 potable-water tank holding 75 L. It feeds the ship's sink, shower, and toilet through under-deck plumbing, doubles as a drinking fountain, and refills as Potable Water at any station's refuel kiosk.",
+    "strItemDef": "ItmWaterTankSmallLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankSmall=1.0x1",
+      "StatBasePrice=1.0x150.0",
+      "StatInstallProgressMax=1.0x400",
+      "StatUninstallProgressMax=1.0x400",
+      "StatVolume=1.0x0.2",
+      "StatMass=1.0x12.0",
+      "StatDamageMax=1.0x12",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x120"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankSmallLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankSmallLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankMedium",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Medium Water Tank",
+    "strDesc": "A 2x2 potable-water tank holding 600 L - the middle size, for ships that can't spare a 3x3 bay. It feeds the ship's sink, shower, and toilet through under-deck plumbing, doubles as a drinking fountain, and refills as Potable Water at any station's refuel kiosk.",
+    "strItemDef": "ItmWaterTankMedium",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory",
+      "SeekDrink",
+      "SeekDrinkHydratorNotThirstyPlayer",
+      "SeekDrinkGluttonously",
+      "ACTDispenseLiquid"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsContainer=1.0x1.0",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankMedium=1.0x1",
+      "StatBasePrice=1.0x600.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatVolume=1.0x0.6",
+      "StatMass=1.0x36.0",
+      "StatDamageMax=1.0x20",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "strContainerCT": "TIsFitContainerLiquid",
+    "nContainerHeight": 2,
+    "nContainerWidth": 2,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankMediumDamage,StatDamageMax,1.0"
+    ],
+    "mapPoints": [
+      "use,-8,-24"
+    ],
+    "strPortraitImg": "ItmWaterTankMedium",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankMediumLoose",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Medium Water Tank (Loose)",
+    "strDesc": "A 2x2 potable-water tank holding 600 L - the middle size, for ships that can't spare a 3x3 bay. It feeds the ship's sink, shower, and toilet through under-deck plumbing, doubles as a drinking fountain, and refills as Potable Water at any station's refuel kiosk.",
+    "strItemDef": "ItmWaterTankMediumLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankMedium=1.0x1",
+      "StatBasePrice=1.0x600.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatVolume=1.0x0.6",
+      "StatMass=1.0x36.0",
+      "StatDamageMax=1.0x20",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankMediumLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankMediumLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankLarge",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Large Water Tank",
+    "strDesc": "A 3x3 bulk potable-water tank holding 2,000 L - enough to keep a full crew drinking and showered across a long haul. Feeds the ship's fixtures through under-deck plumbing, and refills as Potable Water at any refuel kiosk.",
+    "strItemDef": "ItmWaterTankLarge",
+    "strType": "Item",
+    "aInteractions": [],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankLarge=1.0x1",
+      "StatBasePrice=1.0x1350.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x1.0",
+      "StatMass=1.0x60.0",
+      "StatDamageMax=1.0x30",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x240"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankLargeDamage,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterTankLarge",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankLargeLoose",
+    "strNameShort": "Water Tank",
+    "strNameFriendly": "Large Water Tank (Loose)",
+    "strDesc": "A 3x3 bulk potable-water tank holding 2,000 L - enough to keep a full crew drinking and showered across a long haul. Feeds the ship's fixtures through under-deck plumbing, and refills as Potable Water at any refuel kiosk.",
+    "strItemDef": "ItmWaterTankLargeLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWater=1.0x1",
+      "IsWaterTankLarge=1.0x1",
+      "StatBasePrice=1.0x1350.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x1.0",
+      "StatMass=1.0x60.0",
+      "StatDamageMax=1.0x30",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x240"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankLargeLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankLargeLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmShower01",
+    "strNameShort": "Shower",
+    "strNameFriendly": "Shower",
+    "strDesc": "A 2x2 shower stall. A wash restores full hygiene, and a clean spacer shakes off infection faster, drawing about 6 L per wash straight from the ship's water tanks.",
+    "strItemDef": "ItmShower01",
+    "strType": "Item",
+    "aInteractions": [
+      "SeekShower",
+      "SeekShowerLowNeed"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsShower01=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "StatBasePrice=1.0x600.0",
+      "StatInstallProgressMax=1.0x500",
+      "StatUninstallProgressMax=1.0x500",
+      "StatVolume=1.0x0.05",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x15",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "IsWaterFixture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTShower01Damage,StatDamageMax,1.0"
+    ],
+    "mapPoints": [
+      "use,0,-16",
+      "stand,0,0"
+    ],
+    "strPortraitImg": "ItmShower01",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmShower01Loose",
+    "strNameShort": "Shower",
+    "strNameFriendly": "Shower (Loose)",
+    "strDesc": "A 2x2 shower stall. A wash restores full hygiene, and a clean spacer shakes off infection faster, drawing about 6 L per wash straight from the ship's water tanks.",
+    "strItemDef": "ItmShower01Loose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsShower01=1.0x1",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "StatBasePrice=1.0x600.0",
+      "StatInstallProgressMax=1.0x500",
+      "StatUninstallProgressMax=1.0x500",
+      "StatVolume=1.0x0.05",
+      "StatMass=1.0x40.0",
+      "StatDamageMax=1.0x15",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTShower01LooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmShower01Loose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWaste",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Waste Water Tank",
+    "strDesc": "A 3x3 bulk holding tank for grey/black water. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 2,000 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWaste",
+    "strType": "Item",
+    "aInteractions": [],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWaste=1.0x1",
+      "StatBasePrice=1.0x1080.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x1.0",
+      "StatMass=1.0x60.0",
+      "StatLiqH2OWaste=1.0x0",
+      "StatDamageMax=1.0x30",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x240"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteDamage,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterTankWaste",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWasteLoose",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Waste Water Tank (Loose)",
+    "strDesc": "A 3x3 bulk holding tank for grey/black water. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 2,000 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWasteLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWaste=1.0x1",
+      "StatBasePrice=1.0x1080.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x1.0",
+      "StatMass=1.0x60.0",
+      "StatDamageMax=1.0x30",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x240"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankWasteLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWasteSmall",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Small Waste Water Tank",
+    "strDesc": "A compact 1x1 holding tank for grey/black water. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 75 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWasteSmall",
+    "strType": "Item",
+    "aInteractions": [],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWasteSmall=1.0x1",
+      "StatBasePrice=1.0x120.0",
+      "StatInstallProgressMax=1.0x400",
+      "StatUninstallProgressMax=1.0x400",
+      "StatVolume=1.0x0.2",
+      "StatMass=1.0x12.0",
+      "StatLiqH2OWaste=1.0x0",
+      "StatDamageMax=1.0x12",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x120"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteSmallDamage,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterTankWasteSmall",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallLoose",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Small Waste Water Tank (Loose)",
+    "strDesc": "A compact 1x1 holding tank for grey/black water. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 75 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWasteSmallLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWasteSmall=1.0x1",
+      "StatBasePrice=1.0x120.0",
+      "StatInstallProgressMax=1.0x400",
+      "StatUninstallProgressMax=1.0x400",
+      "StatVolume=1.0x0.2",
+      "StatMass=1.0x12.0",
+      "StatDamageMax=1.0x12",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x120"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteSmallLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankWasteSmallLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWasteMedium",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Medium Waste Water Tank",
+    "strDesc": "A 2x2 holding tank for grey/black water - the middle size, for ships that can't spare a 3x3 bay. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 600 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWasteMedium",
+    "strType": "Item",
+    "aInteractions": [],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWasteMedium=1.0x1",
+      "StatBasePrice=1.0x480.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatVolume=1.0x0.6",
+      "StatMass=1.0x36.0",
+      "StatLiqH2OWaste=1.0x0",
+      "StatDamageMax=1.0x20",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteMediumDamage,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterTankWasteMedium",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumLoose",
+    "strNameShort": "Waste Tank",
+    "strNameFriendly": "Medium Waste Water Tank (Loose)",
+    "strDesc": "A 2x2 holding tank for grey/black water - the middle size, for ships that can't spare a 3x3 bay. The shower, the toilet and most of what the crew drink drain into it, and a Water Recycler reclaims potable water from it. Holds 600 L; once full it stops accepting and the overflow is lost, so size your treatment to your crew.",
+    "strItemDef": "ItmWaterTankWasteMediumLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsVesselWasteWater=1.0x1",
+      "IsWaterTankWasteMedium=1.0x1",
+      "StatBasePrice=1.0x480.0",
+      "StatInstallProgressMax=1.0x600",
+      "StatUninstallProgressMax=1.0x600",
+      "StatVolume=1.0x0.6",
+      "StatMass=1.0x36.0",
+      "StatDamageMax=1.0x20",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x180"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterTankWasteMediumLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterTankWasteMediumLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterFilterWater",
+    "strNameShort": "Water Filter",
+    "strNameFriendly": "Water Reclamation Filter",
+    "strDesc": "A swappable membrane cartridge for a Water Recycler. It is made from the cheapest materials the supplier could find, and ship-breaking is sweaty work, so it clogs fast: it is rated for about 130 L of waste water, roughly two weeks for one crew member. The recycler will not run without a live filter, so carry spares.",
+    "strItemDef": "ItmWaterFilterWater",
+    "strType": "Item",
+    "nStackLimit": 1,
+    "aInteractions": [
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsComponent=1.0x1",
+      "IsMechanical=1.0x1",
+      "IsWaterFilterWater=1.0x1.0",
+      "IsWaterFilterReady=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsPocketable=1.0x1.0",
+      "StatBasePrice=1.0x450",
+      "StatMass=1.0x3.0",
+      "StatWaterFilterLife=1.0x6000",
+      "StatDamageMax=1.0x5",
+      "IsCategoryIndustrialProducts=1.0x1",
+      "StatDismantleProgressMax=1.0x60"
+    ],
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterFilterWaterDamage,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterFilterWater",
+    "mapSlotEffects": [
+      "heldL",
+      "HeldItmDefaultL",
+      "heldR",
+      "HeldItmDefaultR"
+    ]
+  },
+  {
+    "strName": "ItmWaterRecycler",
+    "strNameShort": "Recycler",
+    "strNameFriendly": "Water Recycler",
+    "strDesc": "A 2x2 reclamation unit that treats grey/black water from a Waste Water Tank back into potable water and pipes the result into your water tanks, largest first. Recovers about 98% of what it processes; the rest is lost. Needs power and a live reclamation filter to run - swap the filter through its inventory. Switch it OFF or ON from its panel; while ON it runs only when there is waste to treat and tank space to fill.",
+    "strItemDef": "ItmWaterRecycler",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory",
+      "GUIWaterRecycler"
+    ],
+    "aStartingConds": [
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsPowered=1.0x1",
+      "IsWaterRecycler=1.0x1",
+      "IsContainer=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "StatBasePrice=1.0x7000.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x85.0",
+      "StatDamageMax=1.0x8",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "IsSignalable=1.0x1",
+      "StatDismantleProgressMax=1.0x300"
+    ],
+    "strContainerCT": "TIsFitContainerWaterFilter",
+    "nContainerHeight": 1,
+    "nContainerWidth": 1,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterRecyclerDamage,StatDamageMax,1.0",
+      "Electrical,Electrical"
+    ],
+    "mapPoints": [
+      "use,0,24",
+      "PowerA,-8,-24",
+      "PowerB,-8,24",
+      "PowerC,-24,-8",
+      "PowerD,24,-8"
+    ],
+    "mapGUIPropMaps": [
+      "Panel A",
+      "WaterRecyclerUI",
+      "Electrical"
+    ],
+    "strPortraitImg": "ItmWaterRecycler",
+    "aTickers": [
+      "Power"
+    ],
+    "jsonPI": "WaterRecycler01"
+  },
+  {
+    "strName": "ItmWaterRecyclerLoose",
+    "strNameShort": "Recycler",
+    "strNameFriendly": "Water Recycler (Loose)",
+    "strDesc": "A 2x2 reclamation unit that treats grey/black water from a Waste Water Tank back into potable water and pipes the result into your water tanks, largest first. Recovers about 98% of what it processes; the rest is lost. Needs power and a live reclamation filter to run - swap the filter through its inventory. Switch it OFF or ON from its panel; while ON it runs only when there is waste to treat and tank space to fill.",
+    "strItemDef": "ItmWaterRecyclerLoose",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory",
+      "DropItem",
+      "PickupItem"
+    ],
+    "aStartingConds": [
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "IsCumbersome=1.0x1.0",
+      "IsWaterRecycler=1.0x1",
+      "IsContainer=1.0x1",
+      "StatBasePrice=1.0x7000.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatVolume=1.0x0.1",
+      "StatMass=1.0x85.0",
+      "StatDamageMax=1.0x8",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1",
+      "StatDismantleProgressMax=1.0x300"
+    ],
+    "strContainerCT": "TIsFitContainerWaterFilter",
+    "nContainerHeight": 1,
+    "nContainerWidth": 1,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTWaterRecyclerLooseDamage,StatDamageMax,1.0"
+    ],
+    "mapSlotEffects": [
+      "drag",
+      "Blank"
+    ],
+    "strPortraitImg": "ItmWaterRecyclerLoose",
+    "jsonPI": null
+  },
+  {
+    "strName": "ItmWaterRecyclerDmg",
+    "strNameShort": "Recycler",
+    "strNameFriendly": "Water Recycler (Damaged)",
+    "strDesc": "A water reclamation unit, seized up and offline. Repair it in place with a Mortorq, a soldering iron and spare parts to bring it back into service, or uninstall it to haul away and repair later. Any filter it held stays in its inventory.",
+    "strItemDef": "ItmWaterRecyclerDmg",
+    "strType": "Item",
+    "aInteractions": [
+      "Inventory"
+    ],
+    "aStartingConds": [
+      "IsDamaged=1.0x1",
+      "IsHiddenInv=1.0x1",
+      "IsInstalled=1.0x1",
+      "IsOff=1.0x1",
+      "IsWaterRecycler=1.0x1",
+      "IsContainer=1.0x1",
+      "IsSalvageValueHigh=1.0x1.0",
+      "IsSolid=1.0x1.0",
+      "IsWaterproof=1.0x1.0",
+      "StatBasePrice=1.0x1250.0",
+      "StatInstallProgressMax=1.0x800",
+      "StatUninstallProgressMax=1.0x800",
+      "StatRepairProgressMax=1.0x2000",
+      "StatMass=1.0x85.0",
+      "StatDamageMax=1.0x24",
+      "IsMechanical=1.0x1",
+      "IsCategoryFurniture=1.0x1"
+    ],
+    "strContainerCT": "TIsFitContainerWaterFilter",
+    "nContainerHeight": 1,
+    "nContainerWidth": 1,
+    "aUpdateCommands": [
+      "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+    ],
+    "strPortraitImg": "ItmWaterRecyclerDmg",
+    "jsonPI": null
+  }
+]

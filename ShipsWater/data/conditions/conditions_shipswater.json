@@ -1,0 +1,66 @@
+[
+  {
+    "strName": "StatLiqH2O",
+    "strNameFriendly": "Water",
+    "strColor": "N2Blue",
+    "strDesc": "[us]'s stored potable water in L.",
+    "bPersists": true,
+    "nDisplaySelf": 3,
+    "nDisplayOther": 3,
+    "nDisplayType": 1,
+    "fConversionFactor": 1.0,
+    "strDisplayBonus": " L"
+  },
+  {
+    "strName": "IsHygienic",
+    "strNameFriendly": "Hygienic",
+    "strColor": "Good",
+    "strDesc": "[us] [is] clean and freshly presentable.",
+    "nDisplaySelf": 2,
+    "nDisplayOther": 2,
+    "fDuration": 0.0,
+    "fClampMax": 1.0
+  },
+  {
+    "strName": "StatLiqH2OWaste",
+    "strNameFriendly": "Waste Water",
+    "strColor": "Neutral",
+    "strDesc": "[us]'s stored waste (grey/black) water in L, awaiting reclamation.",
+    "bPersists": true,
+    "nDisplaySelf": 3,
+    "nDisplayOther": 3,
+    "nDisplayType": 1,
+    "fConversionFactor": 1.0,
+    "strDisplayBonus": " L"
+  },
+  {
+    "strName": "StatWaterFilterLife",
+    "strNameFriendly": "Filter Life",
+    "strColor": "Neutral",
+    "strDesc": "[us]'s remaining reclamation-filter life, in L of waste it can still process.",
+    "bPersists": true,
+    "nDisplaySelf": 3,
+    "nDisplayOther": 3,
+    "nDisplayType": 1,
+    "fConversionFactor": 1.0,
+    "strDisplayBonus": " L"
+  },
+  {
+    "strName": "StatShowerPending",
+    "strNameFriendly": "",
+    "strColor": "Neutral",
+    "strDesc": "Internal: shower washes taken but not yet charged against the ship's tanks.",
+    "bPersists": true,
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0
+  },
+  {
+    "strName": "StatShipsTapLitres",
+    "strNameFriendly": "",
+    "strColor": "Neutral",
+    "strDesc": "Internal: litres of ship's tank water this tap serving cost when it was poured.",
+    "bPersists": true,
+    "nDisplaySelf": 0,
+    "nDisplayOther": 0
+  }
+]

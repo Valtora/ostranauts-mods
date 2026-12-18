@@ -1,0 +1,21 @@
+[
+  {
+    "strName": "Testudo Safe Pump Simple Conditions",
+    "aValues": [
+      "IsSafePumpTestudo",
+      "Testudo Safe Pump",
+      "[us] [is] a Testudo Safe Pump - a cabinet that safely fills O2 Bottles.",
+      "2",
+      "2",
+      "Neutral",
+      "false",
+      "IsSafePumpTestudoFilling",
+      "Filling",
+      "[us] [is] actively filling a stored O2 Bottle.",
+      "2",
+      "2",
+      "Neutral",
+      "false"
+    ]
+  }
+]

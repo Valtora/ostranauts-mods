@@ -1,0 +1,172 @@
+[
+  {
+    "strName": "MSWaterTankSmallDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankSmallDamage"
+  },
+  {
+    "strName": "MSWaterTankSmallLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankSmallLooseDamage"
+  },
+  {
+    "strName": "MSWaterTankMediumDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankMediumDamage"
+  },
+  {
+    "strName": "MSWaterTankMediumLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankMediumLooseDamage"
+  },
+  {
+    "strName": "MSWaterTankLargeDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankLargeDamage"
+  },
+  {
+    "strName": "MSWaterTankLargeLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankLargeLooseDamage"
+  },
+  {
+    "strName": "MSShower01Damage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmShower01Damage"
+  },
+  {
+    "strName": "MSShower01LooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmShower01LooseDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteLooseDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteSmallDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteSmallDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteSmallLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteSmallLooseDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteMediumDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteMediumDamage"
+  },
+  {
+    "strName": "MSWaterTankWasteMediumLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterTankWasteMediumLooseDamage"
+  },
+  {
+    "strName": "MSWaterFilterWaterDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterFilterWaterDamage"
+  },
+  {
+    "strName": "MSWaterRecyclerDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterRecyclerDamage"
+  },
+  {
+    "strName": "MSWaterRecyclerLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmWaterRecyclerLooseDamage"
+  }
+]

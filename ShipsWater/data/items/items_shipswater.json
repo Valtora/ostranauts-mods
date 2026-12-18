@@ -1,0 +1,440 @@
+[
+  {
+    "strName": "ItmWaterTankSmall",
+    "strImg": "ItmWaterTankSmall",
+    "strImgNorm": "ItmWaterTankSmalln",
+    "strImgDamaged": "ItmWaterTankSmallDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 1,
+    "aSocketAdds": [
+      "TILFixtureAdds"
+    ],
+    "aSocketForbids": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankSmallLoose",
+    "strImg": "ItmWaterTankSmallLoose",
+    "strImgNorm": "ItmWaterTankSmallLoosen",
+    "strImgDamaged": "ItmWaterTankSmallDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 1,
+    "aSocketAdds": [
+      "TILItemAdds"
+    ],
+    "aSocketForbids": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILItemForbids",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankMedium",
+    "strImg": "ItmWaterTankMedium",
+    "strImgNorm": "ItmWaterTankMediumn",
+    "strImgDamaged": "ItmWaterTankMediumDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.6,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankMediumLoose",
+    "strImg": "ItmWaterTankMediumLoose",
+    "strImgNorm": "ItmWaterTankMediumLoosen",
+    "strImgDamaged": "ItmWaterTankMediumDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankLarge",
+    "strImg": "ItmWaterTankLarge",
+    "strImgNorm": "ItmWaterTankLargen",
+    "strImgDamaged": "ItmWaterTankLargeDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.75,
+    "nCols": 3,
+    "aSocketAdds": [
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds"
+    ],
+    "aSocketForbids": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "TILObstruction",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "TILObstruction",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "TILObstruction",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "TILFloor",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "TILFloor",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "TILFloor",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankLargeLoose",
+    "strImg": "ItmWaterTankLargeLoose",
+    "strImgNorm": "ItmWaterTankLargeLoosen",
+    "strImgDamaged": "ItmWaterTankLargeDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 3,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmShower01",
+    "strImg": "ItmShower01",
+    "strImgNorm": "ItmShower01n",
+    "strImgDamaged": "ItmShower01Dmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.02,
+    "nCols": 2,
+    "aSocketAdds": [
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds",
+      "TILFixtureAdds"
+    ],
+    "aSocketForbids": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "TILObstruction",
+      "TILObstruction",
+      "Blank",
+      "Blank",
+      "TILObstructionDismount",
+      "TILObstructionDismount",
+      "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "TILFloor",
+      "TILFloor",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ]
+  },
+  {
+    "strName": "ItmShower01Loose",
+    "strImg": "ItmShower01Loose",
+    "strImgNorm": "ItmShower01Loosen",
+    "strImgDamaged": "ItmShower01DmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.02,
+    "nCols": 2,
+    "aSocketAdds": [
+      "TILItemAdds",
+      "TILItemAdds",
+      "TILItemAdds",
+      "TILItemAdds"
+    ],
+    "aSocketForbids": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "TILItemForbids",
+      "TILItemForbids",
+      "Blank",
+      "Blank",
+      "TILItemForbids",
+      "TILItemForbids",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank",
+      "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWaste",
+    "strImg": "ItmWaterTankWaste",
+    "strImgNorm": "ItmWaterTankWasten",
+    "strImgDamaged": "ItmWaterTankWasteDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.75,
+    "nCols": 3,
+    "aSocketAdds": [
+      "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds"
+    ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteLoose",
+    "strImg": "ItmWaterTankWasteLoose",
+    "strImgNorm": "ItmWaterTankWasteLoosen",
+    "strImgDamaged": "ItmWaterTankWasteDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 3,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteSmall",
+    "strImg": "ItmWaterTankWasteSmall",
+    "strImgNorm": "ItmWaterTankWasteSmalln",
+    "strImgDamaged": "ItmWaterTankWasteSmallDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 1,
+    "aSocketAdds": [ "TILFixtureAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "TILObstruction", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "TILFloor", "Blank", "Blank", "Blank", "Blank" ]
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallLoose",
+    "strImg": "ItmWaterTankWasteSmallLoose",
+    "strImgNorm": "ItmWaterTankWasteSmallLoosen",
+    "strImgDamaged": "ItmWaterTankWasteSmallDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 1,
+    "aSocketAdds": [ "TILItemAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank" ]
+  },
+  {
+    "strName": "ItmWaterTankWasteMedium",
+    "strImg": "ItmWaterTankWasteMedium",
+    "strImgNorm": "ItmWaterTankWasteMediumn",
+    "strImgDamaged": "ItmWaterTankWasteMediumDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.6,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumLoose",
+    "strImg": "ItmWaterTankWasteMediumLoose",
+    "strImgNorm": "ItmWaterTankWasteMediumLoosen",
+    "strImgDamaged": "ItmWaterTankWasteMediumDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterFilterWater",
+    "strImg": "ItmWaterFilterWater",
+    "strImgNorm": "ItmWaterFilterWatern",
+    "strImgDamaged": "ItmWaterFilterWaterDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 1,
+    "aSocketAdds": [ "TILItemAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank" ]
+  },
+  {
+    "strName": "ItmWaterRecycler",
+    "strImg": "ItmWaterRecycler",
+    "strImgNorm": "ItmWaterRecyclern",
+    "strImgDamaged": "ItmWaterRecyclerDmg",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterRecyclerDmg",
+    "strImg": "ItmWaterRecyclerDmg",
+    "strImgNorm": "ItmWaterRecyclern",
+    "strImgDamaged": "",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds" ],
+    "aSocketForbids": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "TILObstruction", "TILObstruction", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ],
+    "aSocketReqs": [
+      "Blank", "Blank", "Blank", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "TILFloor", "TILFloor", "Blank", "Blank", "Blank", "Blank", "Blank"
+    ]
+  },
+  {
+    "strName": "ItmWaterRecyclerLoose",
+    "strImg": "ItmWaterRecyclerLoose",
+    "strImgNorm": "ItmWaterRecyclerLoosen",
+    "strImgDamaged": "ItmWaterRecyclerDmgLoose",
+    "strDmgColor": "DamageTintNone",
+    "fZScale": 0.5,
+    "nCols": 2,
+    "aSocketAdds": [ "TILItemAdds", "TILItemAdds", "TILItemAdds", "TILItemAdds" ],
+    "aSocketForbids": [ "Blank", "Blank", "Blank", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "TILItemForbids", "TILItemForbids", "Blank", "Blank", "Blank", "Blank", "Blank" ],
+    "aSocketReqs": [ "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank", "Blank" ]
+  }
+]

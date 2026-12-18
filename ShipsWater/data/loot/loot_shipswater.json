@@ -1,0 +1,122 @@
+[
+  {
+    "strName": "CTShowerCleanseActor",
+    "aCOs": [
+      "TDnHygiene=1.0x120",
+      "TDnSelfRespect=1.0x4",
+      "TUpPrivacy=1.0x6",
+      "TUpSleepComfort=1.0x6"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CTShowerConsumeWater",
+    "aCOs": [
+      "TUpShowerPending=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "CONDDcHygiene01",
+    "aCOs": [
+      "DcHygiene01=1.0x1",
+      "-ThreshStatSleepComfort=1.0x0.1",
+      "ThreshStatSelfRespect=1.0x0.05",
+      "ThreshStatAchievement=1.0x0.05",
+      "IsHygienic=1.0x1",
+      "StatInfectionHealRate=1.0x0.08"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "CTToiletFlush",
+    "aCOs": [
+      "TDnLiqH2O=1.0x1.0"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  },
+  {
+    "strName": "ItmWaterTankSmallLoose",
+    "aCOs": [
+      "ItmWaterTankSmallLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankMediumLoose",
+    "aCOs": [
+      "ItmWaterTankMediumLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankLargeLoose",
+    "aCOs": [
+      "ItmWaterTankLargeLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmShower01Loose",
+    "aCOs": [
+      "ItmShower01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteLoose",
+    "aCOs": [
+      "ItmWaterTankWasteLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteSmallLoose",
+    "aCOs": [
+      "ItmWaterTankWasteSmallLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterTankWasteMediumLoose",
+    "aCOs": [
+      "ItmWaterTankWasteMediumLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterRecyclerLoose",
+    "aCOs": [
+      "ItmWaterRecyclerLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmWaterFilterWater",
+    "aCOs": [
+      "ItmWaterFilterWater=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "CTRecyclerCycle",
+    "aCOs": [
+      "TUpRecyclerCycleReq=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "trigger"
+  }
+]

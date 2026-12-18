@@ -1,0 +1,14 @@
+[
+  {
+    "strName" : "WaterRecyclerUI",
+    "dictGUIPropMap" : [
+      "strGUIPrefab", "GUIOnOff",
+      "strFriendlyName", "Water Recycler",
+      "strGUIPrefabRight", null,
+      "strGUIPrefabLeft", null,
+      "strGUIPrefabUp", null,
+      "strGUIPrefabDown", null,
+      "strTitle", "Recycler Override"
+    ]
+  }
+]

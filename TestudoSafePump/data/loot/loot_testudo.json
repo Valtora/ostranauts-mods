@@ -1,0 +1,137 @@
+[
+  {
+    "strName": "ItmSafePumpTestudoLoose",
+    "aCOs": [
+      "ItmSafePumpTestudoLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTSafePumpTestudoDamage",
+    "strType": "interaction",
+    "aLoots": [],
+    "aCOs": [
+      "MSSafePumpTestudoDamage=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTSafePumpTestudoLooseDamage",
+    "strType": "interaction",
+    "aLoots": [],
+    "aCOs": [
+      "MSSafePumpTestudoLooseDamage=1.0x1"
+    ]
+  },
+  {
+    "strName": "ACTSafePumpTestudoDestroy",
+    "strType": "interaction",
+    "aLoots": [],
+    "aCOs": [
+      "MSSafePumpTestudoDestroy=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoDamage",
+    "strType": "item",
+    "aLoots": [
+      "ItmSafePumpTestudoComponents=1.0x1"
+    ],
+    "aCOs": [
+      "ItmSafePumpTestudoDmg=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoLooseDamage",
+    "strType": "item",
+    "aLoots": [
+      "ItmSafePumpTestudoComponents=1.0x1"
+    ],
+    "aCOs": [
+      "ItmSafePumpTestudoDmgLoose=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoComponents",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=0.5x1",
+      "ItmPartsMechSmall01=1.0x1-2",
+      "ItmPartsElecSmall01=0.5x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoShell",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmScrapTrash=1.0x1-2",
+      "ItmScrapSteel=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmPartsElecSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "ItmSafePumpTestudoLooseDismantle",
+    "strType": "item",
+    "aLoots": [],
+    "aCOs": [
+      "ItmComponentMotor01=1.0x1",
+      "ItmPartsMechSmall01=1.0x2",
+      "ItmPartsElecSmall01=1.0x1",
+      "ItmScrapSteel=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ]
+  },
+  {
+    "strName": "CONDSafePumpTestudoInstallProgress",
+    "strType": "trigger",
+    "aLoots": [],
+    "aCOs": [
+      "TUpInstallProgress=1x5"
+    ]
+  },
+  {
+    "strName": "CONDSafePumpTestudoUninstallProgress",
+    "strType": "trigger",
+    "aLoots": [],
+    "aCOs": [
+      "TUpUninstallProgress=1x5"
+    ]
+  },
+  {
+    "strName": "CONDSafePumpTestudoRepairProgress",
+    "strType": "trigger",
+    "aLoots": [],
+    "aCOs": [
+      "TUpRepairProgress=1x5"
+    ]
+  },
+  {
+    "strName": "CONDSafePumpTestudoUndamageProgress",
+    "strType": "trigger",
+    "aLoots": [],
+    "aCOs": [
+      "TDnStatDamage=1x0.00625"
+    ]
+  },
+  {
+    "strName": "CONDSafePumpTestudoDismantleProgress",
+    "strType": "trigger",
+    "aLoots": [],
+    "aCOs": [
+      "TUpStatDismantleProgress=1x1"
+    ]
+  }
+]
